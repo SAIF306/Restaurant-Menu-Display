@@ -46,8 +46,8 @@ restaurantmenu_meermohammedsaif/
 
 > Replace the placeholders below after you push to GitHub and deploy.
 
-- **GitHub Repository:** [YOUR_GITHUB_REPO_LINK_HERE]
-- **Live Website:** [YOUR_DEPLOYMENT_LINK_HERE]
+- **GitHub Repository:** https://github.com/SAIF306/restaurant-menu-display.git
+- **Live Website:** https://steady-hummingbird-ae728f.netlify.app
 
 ## Run Locally
 
